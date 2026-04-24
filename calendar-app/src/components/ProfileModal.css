@@ -1,0 +1,115 @@
+.pm-overlay {
+  position: fixed; inset: 0; background: rgba(0,0,0,0.45);
+  display: flex; align-items: center; justify-content: center;
+  z-index: 1200; animation: pmFade 0.15s ease;
+}
+@keyframes pmFade { from{opacity:0} to{opacity:1} }
+
+.pm-modal {
+  background: #fff; border-radius: 20px;
+  box-shadow: 0 24px 80px rgba(0,0,0,0.18);
+  width: 92vw; max-width: 440px;
+  display: flex; flex-direction: column; overflow: hidden;
+  animation: pmSlide 0.2s ease;
+}
+@keyframes pmSlide { from{transform:translateY(16px);opacity:0} to{transform:translateY(0);opacity:1} }
+
+/* Header */
+.pm-header {
+  display: flex; align-items: center; gap: 12px;
+  padding: 18px 20px; background: #F8FAFC;
+  border-bottom: 1px solid #E5E7EB;
+}
+.pm-avatar {
+  width: 44px; height: 44px; border-radius: 50%;
+  background: #6366F1; color: white;
+  font-size: 18px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.pm-info { flex: 1; min-width: 0; }
+.pm-name { font-size: 15px; font-weight: 700; color: #111827; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pm-role { font-size: 12px; color: #6B7280; margin-top: 2px; }
+.pm-group { color: #9CA3AF; }
+.pm-close {
+  width: 30px; height: 30px; background: #E5E7EB; border: none;
+  border-radius: 50%; font-size: 13px; color: #6B7280; cursor: pointer; flex-shrink: 0;
+}
+.pm-close:hover { background: #D1D5DB; }
+
+/* Tabs */
+.pm-tabs {
+  display: flex; border-bottom: 1px solid #E5E7EB;
+}
+.pm-tab {
+  flex: 1; padding: 12px; background: none; border: none;
+  font-size: 13px; font-weight: 600; color: #6B7280;
+  cursor: pointer; position: relative;
+  transition: color 0.15s;
+}
+.pm-tab:hover { color: #374151; }
+.pm-tab.active { color: #6366F1; }
+.pm-tab.active::after {
+  content: "";
+  position: absolute; bottom: 0; left: 12px; right: 12px;
+  height: 2px; background: #6366F1; border-radius: 2px;
+}
+
+/* Body */
+.pm-body { padding: 20px; }
+.pm-section { display: flex; flex-direction: column; gap: 14px; }
+
+.pm-field { display: flex; flex-direction: column; gap: 5px; }
+.pm-field label { font-size: 12px; font-weight: 600; color: #374151; }
+.pm-input {
+  padding: 9px 12px; border: 1.5px solid #E5E7EB; border-radius: 8px;
+  font-size: 13px; font-family: inherit; outline: none;
+}
+.pm-input:focus { border-color: #6366F1; }
+
+.pm-error   { background: #FEF2F2; border: 1px solid #FECACA; color: #DC2626; padding: 8px 12px; border-radius: 8px; font-size: 13px; }
+.pm-success { background: #F0FDF4; border: 1px solid #BBF7D0; color: #15803D; padding: 8px 12px; border-radius: 8px; font-size: 13px; }
+
+.pm-btn-primary {
+  padding: 10px; background: #6366F1; border: none; border-radius: 8px;
+  font-size: 13px; font-weight: 700; color: white; cursor: pointer;
+}
+.pm-btn-primary:hover    { background: #4F46E5; }
+.pm-btn-primary:disabled { background: #A5B4FC; cursor: not-allowed; }
+
+.pm-btn-danger {
+  padding: 10px; background: #FEF2F2; border: 1.5px solid #FECACA;
+  border-radius: 8px; font-size: 13px; font-weight: 600; color: #DC2626; cursor: pointer;
+}
+.pm-btn-danger:hover { background: #FEE2E2; }
+
+/* Google info */
+.pm-google-info {
+  display: flex; align-items: flex-start; gap: 12px;
+  background: #F8FAFC; border-radius: 10px; padding: 14px;
+  border: 1px solid #E5E7EB;
+}
+.pm-google-icon { font-size: 28px; }
+.pm-google-title { font-size: 14px; font-weight: 700; color: #111827; }
+.pm-google-sub   { font-size: 12px; color: #6B7280; margin-top: 3px; line-height: 1.4; }
+
+/* Footer */
+.pm-footer {
+  padding: 12px 20px; border-top: 1px solid #F3F4F6;
+  display: flex; justify-content: flex-end;
+}
+.pm-btn-logout {
+  padding: 8px 16px; background: none; border: 1.5px solid #E5E7EB;
+  border-radius: 8px; font-size: 13px; font-weight: 600;
+  color: #6B7280; cursor: pointer;
+}
+.pm-btn-logout:hover { background: #FEF2F2; border-color: #FECACA; color: #DC2626; }
+
+.pm-google-status {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 13px; font-weight: 600; color: #374151;
+}
+.pm-google-dot {
+  width: 8px; height: 8px; border-radius: 50%; background: #D1D5DB;
+}
+.pm-google-dot.connected { background: #22C55E; }

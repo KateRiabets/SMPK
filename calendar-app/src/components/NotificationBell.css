@@ -1,0 +1,68 @@
+.nb-wrap { position: relative; }
+
+.nb-btn {
+  position: relative;
+  background: none; border: none;
+  font-size: 18px; cursor: pointer;
+  padding: 4px 6px; border-radius: 8px;
+  transition: background 0.15s;
+}
+.nb-btn:hover { background: #F3F4F6; }
+
+.nb-badge {
+  position: absolute; top: -2px; right: -2px;
+  background: #EF4444; color: white;
+  font-size: 10px; font-weight: 700;
+  min-width: 16px; height: 16px;
+  border-radius: 99px; padding: 0 4px;
+  display: flex; align-items: center; justify-content: center;
+  border: 2px solid white;
+}
+
+.nb-panel {
+  position: absolute; top: calc(100% + 8px); right: 0;
+  width: 320px; max-height: 420px;
+  background: #fff; border-radius: 14px;
+  box-shadow: 0 8px 40px rgba(0,0,0,0.16);
+  border: 1px solid #E5E7EB;
+  display: flex; flex-direction: column;
+  overflow: hidden; z-index: 2000;
+  animation: nbSlide 0.15s ease;
+}
+@keyframes nbSlide { from{opacity:0;transform:translateY(-6px)} to{opacity:1;transform:translateY(0)} }
+
+.nb-header {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 12px 14px; border-bottom: 1px solid #F3F4F6; flex-shrink: 0;
+}
+.nb-title { font-size: 14px; font-weight: 700; color: #111827; }
+.nb-mark-all {
+  font-size: 11px; color: #6366F1; background: none; border: none;
+  cursor: pointer; font-weight: 600;
+}
+.nb-mark-all:hover { text-decoration: underline; }
+
+.nb-body { flex: 1; overflow-y: auto; }
+.nb-empty { text-align: center; color: #9CA3AF; font-size: 13px; padding: 24px; }
+
+.nb-item {
+  display: flex; align-items: flex-start; gap: 10px;
+  padding: 11px 14px; cursor: pointer;
+  border-bottom: 1px solid #F9FAFB;
+  transition: background 0.1s;
+}
+.nb-item:hover { background: #F9FAFB; }
+.nb-item:last-child { border-bottom: none; }
+
+.nb-icon { font-size: 18px; flex-shrink: 0; margin-top: 1px; }
+.nb-content { flex: 1; min-width: 0; }
+.nb-item-title { font-size: 13px; font-weight: 600; color: #111827; }
+.nb-item-body  { font-size: 12px; color: #6B7280; margin-top: 2px;
+                  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.nb-item-time  { font-size: 11px; color: #9CA3AF; margin-top: 3px; }
+
+/* Кольори по типу */
+.nb-item-consultation_approved { border-left: 3px solid #22C55E; }
+.nb-item-consultation_rejected { border-left: 3px solid #EF4444; }
+.nb-item-consultation_request  { border-left: 3px solid #6366F1; }
+.nb-item-event_invite          { border-left: 3px solid #F97316; }

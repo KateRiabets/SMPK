@@ -1,0 +1,226 @@
+.lesson-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1100;
+  animation: fadeIn 0.15s ease;
+}
+
+@keyframes fadeIn { from{opacity:0} to{opacity:1} }
+
+.lesson-card {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 24px 80px rgba(0,0,0,0.18);
+  width: 90vw;
+  max-width: 460px;
+  max-height: 85vh;
+  overflow-y: auto;
+  animation: slideUp 0.2s ease;
+  position: relative;
+}
+
+@keyframes slideUp {
+  from { transform: translateY(20px); opacity: 0; }
+  to   { transform: translateY(0);    opacity: 1; }
+}
+
+.lesson-color-bar {
+  height: 5px;
+  border-radius: 20px 20px 0 0;
+}
+
+.lesson-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px 8px;
+}
+
+.lesson-type-badge {
+  padding: 4px 12px;
+  border-radius: 20px;
+  border: 1px solid;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.lesson-close {
+  width: 30px;
+  height: 30px;
+  background: #F3F4F6;
+  border: none;
+  border-radius: 50%;
+  font-size: 13px;
+  color: #6B7280;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s;
+}
+.lesson-close:hover { background: #E5E7EB; }
+
+.lesson-body {
+  padding: 4px 20px 24px;
+}
+
+.lesson-title {
+  font-size: 20px;
+  font-weight: 800;
+  color: #111827;
+  line-height: 1.3;
+  margin-bottom: 16px;
+}
+
+.lesson-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.lesson-meta-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: #374151;
+}
+
+.lesson-meta-icon {
+  font-size: 16px;
+  width: 20px;
+  flex-shrink: 0;
+}
+
+.lesson-link {
+  color: #1A56DB;
+  text-decoration: none;
+  font-weight: 500;
+}
+.lesson-link:hover { text-decoration: underline; }
+
+/* Consultation */
+.lesson-consult {
+  border-top: 1px solid #F3F4F6;
+  padding-top: 16px;
+}
+
+.lesson-consult-btn {
+  width: 100%;
+  padding: 12px;
+  background: #EFF6FF;
+  border: 1.5px solid #BFDBFE;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #1D4ED8;
+  cursor: pointer;
+  transition: background 0.15s;
+  text-align: center;
+}
+.lesson-consult-btn:hover { background: #DBEAFE; }
+
+.lesson-success {
+  background: #F0FDF4;
+  border: 1px solid #BBF7D0;
+  color: #15803D;
+  padding: 12px 14px;
+  border-radius: 10px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.lesson-book-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  background: #F9FAFB;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.lesson-book-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.lesson-slots-loading,
+.lesson-no-slots {
+  font-size: 13px;
+  color: #6B7280;
+  text-align: center;
+  padding: 8px 0;
+}
+
+.lesson-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.lesson-field label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.lesson-field select,
+.lesson-field input {
+  padding: 8px 10px;
+  border: 1.5px solid #E5E7EB;
+  border-radius: 8px;
+  font-size: 13px;
+  color: #111827;
+  background: #fff;
+  outline: none;
+  font-family: inherit;
+}
+.lesson-field select:focus,
+.lesson-field input:focus { border-color: #1A56DB; }
+
+.lesson-error {
+  background: #FEF2F2;
+  border: 1px solid #FECACA;
+  color: #DC2626;
+  padding: 9px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.lesson-book-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.lesson-btn-cancel {
+  padding: 8px 14px;
+  background: none;
+  border: 1.5px solid #E5E7EB;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #6B7280;
+  cursor: pointer;
+}
+.lesson-btn-cancel:hover { background: #F3F4F6; }
+
+.lesson-btn-submit {
+  padding: 8px 14px;
+  background: #1A56DB;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: white;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.lesson-btn-submit:hover { background: #1648C0; }
+.lesson-btn-submit:disabled { background: #93C5FD; cursor: not-allowed; }
